@@ -6,3 +6,7 @@
 2. Add Docker support
 3. Add date to output folder
 4. Change test data
+
+# V1.0.0
+1. Compared with previous version, the new version has ability to identify Neisseria and Hinfluenzae and then automatically add the analysis for clonal complex ad serotype prediction. The users don't need to set the parameters of "isNeisseria" and "isHinfluenzae" in the file params.yaml before running the pipeline.
+2. Some minor changes in the pipeline, such as README file, bash files, etc.
