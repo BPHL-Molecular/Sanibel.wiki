@@ -13,3 +13,5 @@
 3. Correct some issues in the output files.
 # V1.0.1
 minor updates
+# V1.0.2
+add overview image to README.md
